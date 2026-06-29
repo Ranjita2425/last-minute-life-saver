@@ -1,0 +1,6 @@
+{
+  "name": "Last-Minute Life Saver",
+  "description": "An AI-powered emergency recovery room designed to help students, professionals, and entrepreneurs survive looming deadlines using Google Gemini AI, offering brain-dump triage, hourly emergency timelines, and advance avalanche forecast warnings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
